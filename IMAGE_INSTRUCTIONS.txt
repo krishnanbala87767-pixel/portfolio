@@ -1,0 +1,20 @@
+PORTFOLIO IMAGE SETUP INSTRUCTIONS
+===================================
+
+Your profile image needs to be saved as "profile.jpg" in this folder.
+
+Steps to add your image:
+1. Take the profile photo you provided (the image with you in formal attire)
+2. Save it in this directory (c:\Users\DELL\Desktop\portfoilo\) with the filename: profile.jpg
+
+That's it! Once the image file is in place, your portfolio will automatically display it with beautiful animations.
+
+The image will be:
+- Displayed as a circular profile picture at the top of your home section
+- Have a glowing border effect
+- Float up and down smoothly
+- Scale up and rotate slightly on hover
+- Have a beautiful glow effect that pulses
+
+File name must be: profile.jpg
+Location: c:\Users\DELL\Desktop\portfoilo\profile.jpg
